@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Home Liquids</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="row">
+      <a class="logo" href="#top" aria-label="Home">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c-4 5-6 7.5-6 11a6 6 0 0 0 12 0c0-3.500-2-6-6-11z" fill="currentColor"/></svg>
+        <span id="brand"></span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#top">Home</a><a href="#shop">Shop</a><a href="#about">About us</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="icons">
+        <button class="ibtn" id="searchBtn" aria-label="Search" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+        </button>
+        <button class="ibtn" id="cartBtn" aria-label="Open cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 12H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+          <span class="count" id="count" hidden>0</span>
+        </button>
+      </div>
+    </div>
+    <div class="searchrow" id="searchRow" hidden>
+      <input id="q" type="search" placeholder="What are you looking for?" aria-label="Search products">
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="wrap hero" id="top">
+    <article class="banner b1">
+      <div>
+        <h1>A spotless home, ordered in one tap</h1>
+        <a class="btn" href="#shop">Shop Now</a>
+      </div>
+      <div class="art" id="art1" aria-hidden="true"></div>
+    </article>
+    <article class="banner b2">
+      <div>
+        <h2 id="b2name"></h2>
+        <button class="btn" id="b2btn" data-open>Shop Now</button>
+      </div>
+      <div class="art" id="art2" aria-hidden="true"></div>
+    </article>
+  </section>
+
+  <section class="wrap shop" id="shop">
+    <div class="sec-head">
+      <h2>Our Products</h2>
+      <button class="link" id="viewAll">View All</button>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+    <ul class="grid" id="grid"></ul>
+    <p class="none" id="none" hidden>No products found. Try another word.</p>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap">
+      <h2>Home care, made simple</h2>
+      <p>Pick what your home needs, tap order, and we confirm everything with you in WhatsApp. No sign-up and no long forms.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <ul class="perks" id="perks"></ul>
+    <section class="promos">
+      <article class="promo p1">
+        <div><p>Best Seller</p><h3 id="p1name"></h3><button class="btn" id="p1btn" data-open>Shop Now</button></div>
+        <div class="art" id="art3" aria-hidden="true"></div>
+      </article>
+      <article class="promo p2">
+        <div><p>New Arrival</p><h3 id="p2name"></h3><button class="btn" id="p2btn" data-open>Shop Now</button></div>
+        <div class="art" id="art4" aria-hidden="true"></div>
+      </article>
+    </section>
+  </div>
+
+  <section class="wrap contact" id="contact">
+    <h2>Contact</h2>
+    <p>Questions about a product? Message us any time.</p>
+    <div class="actions">
+      <button class="btn green" id="chat">Chat on WhatsApp</button>
+      <a class="btn line" id="phone" href="#"></a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap" id="foot"></div>
+</footer>
+
+<dialog id="sheet" aria-label="Product details"></dialog>
+<dialog id="cartDlg" aria-label="Your cart"></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
